@@ -1,0 +1,5 @@
+---
+description: We use only raw query to deal with the database dont use ORM and we must always put the query in model files never put query in other files.
+globs:  - "**/*.php"
+alwaysApply: true
+---

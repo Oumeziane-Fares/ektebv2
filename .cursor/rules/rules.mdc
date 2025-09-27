@@ -1,0 +1,5 @@
+---
+description: Always add only English commnets
+globs:  - "**/*.php"
+alwaysApply: true
+---
